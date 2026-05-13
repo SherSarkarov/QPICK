@@ -1,0 +1,68 @@
+.quloqchin__title{
+ color: #838383;
+ margin-bottom: 23px;
+}
+.quloqchin__list{
+ display: flex;
+ gap: 30px;
+}
+.quloqchin__card{
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ background-color: #fff;
+ width: 350px;
+ height: 407px;
+ border-radius: 30px;
+ padding: 15px 21px 32px 21px;
+}
+.quloqchin__card__bot{
+ display: flex;
+ justify-content: space-between;
+ width: 307px;
+ margin-top: 54px;
+
+}
+.quloqchin__nomi{
+ color: #1C1C27;
+ margin-bottom: 25px;
+}
+.quloqchin_card__bottom{
+ display: flex;
+ align-items: center;
+ gap: 10px;
+}
+.quloqchin__price{
+ color: #FFA542;
+}
+
+@media (max-width: 1200px) {
+ .quloqchin__list{
+  flex-wrap: wrap;
+  justify-content: center;
+ }
+ .quloqchin__card{
+  width: calc(50% - 15px);
+  height: auto;
+ }
+ .quloqchin__card__bot{
+  width: 100%;
+ }
+}
+
+@media (max-width: 768px) {
+ .quloqchin__card{
+  width: 100%;
+  max-width: 350px;
+ }
+}
+
+@media (max-width: 480px) {
+ .quloqchin__list{
+  gap: 15px;
+ }
+ .quloqchin__card{
+  max-width: 100%;
+  padding: 12px 15px 20px 15px;
+ }
+}

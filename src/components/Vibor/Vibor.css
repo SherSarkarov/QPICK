@@ -1,0 +1,144 @@
+.vibor__wrapper{
+ display: flex;
+ justify-content: space-between;
+}
+.vcard__inner{
+ display: flex;
+ align-items: center;
+}
+.vibor__card{
+ background-color: #fff;
+ border-radius: 30px;
+ width: 633px;
+ padding: 18px 28px 21px 16px;
+ margin-top: 13px;
+ box-shadow: 0px 0px 20px 0px #0000001A;
+
+}
+.select{
+ display: flex;
+ align-items: center;
+}
+
+.vcard__top{
+ display: flex;
+ align-items: start;
+ justify-content: space-between;
+}
+
+.vcard__price{
+ color: #AAAAAA;
+ margin-top: 12px;
+}
+.dastav{
+ border: none;
+ width: 280px;
+ margin-left: 11px;
+}
+.mapimg{
+ margin-top: 18px;
+ margin-bottom: 18px;
+}
+.vcard__txts{
+ margin-left: 23px;
+}
+.del{
+ border: none;
+ background-color: #fff;
+}
+.vibor{
+ margin-top: 29px;
+}
+.vibor__title{
+ font-family: Montserrat;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+.bottom__inner{
+ display: flex;
+ align-items: center;
+ gap: 23px;
+}
+.vcard__bottom{
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+}
+
+.right__wrapper{
+ display: flex;
+ justify-content: space-between;
+ width: 347px;
+ padding: 21px 16px 15px 22px;
+}
+.zakaz{
+ color: #fff;
+ margin: 0 auto;
+}
+.vlink{
+  box-shadow: 0px 0px 20px 0px #00000040;
+ padding: 22px 12px 22px 14px;
+ border-radius: 20px;
+ width: 348px;
+ background-color: #000;
+}
+.vibor__right{
+ background-color: #fff;
+ height: 111px;
+ box-shadow: 0px 0px 20px 0px #0000001A;
+ border-radius: 30px;
+}
+
+@media (max-width: 1200px) {
+ .vibor__wrapper{
+  flex-direction: column;
+  gap: 20px;
+ }
+ .vibor__card{
+  width: 100%;
+ }
+ .right__wrapper{
+  width: 100%;
+ }
+ .vlink{
+  width: 100%;
+ }
+}
+
+@media (max-width: 768px) {
+ .vcard__top{
+  flex-direction: column;
+  gap: 10px;
+ }
+ .vcard__inner{
+  flex-direction: column;
+  align-items: flex-start;
+ }
+ .vcard__txts{
+  margin-left: 0;
+  margin-top: 10px;
+ }
+ .dastav{
+  width: 100%;
+  margin-left: 0;
+ }
+ .mapimg{
+  max-width: 100%;
+  height: auto;
+ }
+}
+
+@media (max-width: 480px) {
+ .vibor__card{
+  padding: 15px;
+  border-radius: 20px;
+ }
+ .bottom__inner{
+  flex-wrap: wrap;
+  gap: 10px;
+ }
+}

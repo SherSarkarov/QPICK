@@ -1,0 +1,188 @@
+.offorit__wrapper{
+ display: flex;
+ align-items: center;
+ margin-top: 12px;
+ gap: 30px;
+}
+.offor__title{
+ margin-top: 30px;
+}
+.offorit__left{
+ box-shadow: 0px 0px 20px 0px #0000001A;
+width: 445px;
+height: 513px;
+padding: 23px 31px 32px 38px;
+border-radius: 30px;
+background-color: #FFFFFF;
+}
+.o__top{
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ margin-bottom: 20px;
+}
+.o-map{
+ width: 375px;
+ height: 146px;
+ border-radius: 10px;
+ margin-bottom: 20px;
+}
+.ocard__mid{
+ display: flex;
+ align-items: center;
+ gap: 12px;
+ margin-bottom: 18px;
+}
+.ocard__select{
+ width: 368px;
+ border-radius: 15px;
+ background-color: #D6D6D6;
+ height: 45px;
+ border: none;
+ margin-bottom: 10px;
+ color: #8E8E8E;
+ padding: 14px 0px 13px 14px;
+}
+.ocard__bottom{
+ display: flex;
+ gap:  13px 30px;
+ width: 368px;
+ flex-wrap: wrap;
+}
+.mesto{
+ width: 164px;
+ height: 45px;
+ border-radius: 15px;
+ border: none;
+ background-color: #D6D6D6;
+ padding: 14px 0 13px 14px;
+}
+
+.right__card{
+ width: 444px;
+ padding: 15px 10px 13px 23px;
+ background: #FFFFFF;
+box-shadow: 0px 0px 20px 0px #0000001A;
+border-radius: 30px;
+margin-bottom: 14px;
+
+}
+.right__card-title{
+ font-family: Montserrat;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 20px;
+line-height: 100%;
+letter-spacing: 0%;
+margin-bottom: 25px;
+}
+.raght__txts{
+ display: flex;
+ gap: 14px;
+ align-items: center;
+}
+.righttop__card{
+ display: flex;
+ flex-direction: column;
+ gap: 12px;
+}
+.zakaz__number{
+ width: 20px;
+}
+.zakaz__name{
+ width: 309px;
+}
+.zakaz__oplata{
+ width: 357px;
+ height: 18px;
+ border: none;
+ background-color: #fff;
+
+}
+.zakaz__promo{
+ width: 357px;
+ height: 18px;
+ border: none;
+ background-color: #fff;
+
+}
+.zakaz__tel{
+ width: 418px;
+ height: 45px;
+ border-radius: 15px;
+ background-color: #D6D6D6;
+ border: none;
+ margin-right: 10px;
+ padding: 14px 0 13px 14px;
+ margin-bottom: 23px;
+}
+.final{
+ box-shadow: 0px 0px 20px 0px #43D85440;
+ background: #101010;
+ color: #FFFFFF;
+ padding: 13px 21px 14px 7px;
+ border-radius: 10px;
+ width: 447px;
+ margin-top: 2px;
+ border: none;
+}
+.offorit__right{
+ display: flex;
+ flex-direction: column;
+}
+
+@media (max-width: 992px) {
+ .offorit__wrapper{
+  flex-direction: column;
+  align-items: stretch;
+ }
+ .offorit__left{
+  width: 100%;
+  height: auto;
+ }
+ .right__card{
+  width: 100%;
+ }
+ .o-map{
+  width: 100%;
+  height: auto;
+ }
+ .ocard__select{
+  width: 100%;
+ }
+ .ocard__bottom{
+  width: 100%;
+ }
+ .zakaz__tel{
+  width: 100%;
+ }
+ .final{
+  width: 100%;
+ }
+ .zakaz__oplata{
+  width: 100%;
+ }
+ .zakaz__promo{
+  width: 100%;
+ }
+ .zakaz__name{
+  width: 100%;
+ }
+}
+
+@media (max-width: 480px) {
+ .offorit__left{
+  padding: 15px;
+  border-radius: 20px;
+ }
+ .ocard__bottom{
+  flex-direction: column;
+ }
+ .mesto{
+  width: 100%;
+ }
+ .right__card{
+  padding: 15px;
+  border-radius: 20px;
+ }
+}

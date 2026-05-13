@@ -1,0 +1,67 @@
+.reklama{
+ display: flex;
+ align-items: center;
+ width: 1110px;
+ height: 197px;
+ background-color: #000;
+ border-radius: 30px;
+ color: #fff;
+ margin-top: 22px;
+}
+.pro{
+ width: 321px;
+position: absolute;
+left: 900px;
+}
+.reklamatxt{
+ width: 200px;
+ position: absolute;
+ left: 500px;
+}
+
+@media (max-width: 1200px) {
+ .reklama{
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+ }
+ .pro{
+  left: auto;
+  right: 20px;
+ }
+ .reklamatxt{
+  left: auto;
+  position: relative;
+  margin-left: 40px;
+ }
+}
+
+@media (max-width: 768px) {
+ .reklama{
+  height: auto;
+  padding: 20px;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+ }
+ .pro{
+  position: relative;
+  right: auto;
+  width: 200px;
+  max-width: 100%;
+ }
+ .reklamatxt{
+  width: 100%;
+  margin-left: 0;
+ }
+}
+
+@media (max-width: 480px) {
+ .reklama{
+  border-radius: 20px;
+  padding: 15px;
+ }
+ .pro{
+  width: 150px;
+ }
+}
